@@ -29,7 +29,7 @@ alias gists='GITHUB_URL=https://github.client.com gist'
 github.client.com:
 - protocol: https
   user: jkarns
-  oauth_token:
+  oauth_token: <PRECIOUS TOKEN HERE>
 ```
 
 ###### ~/.config/vim/after/plugin/fugitive.vim
